@@ -44,9 +44,9 @@ uv run pytest tests/
 
 ## Project Structure
 
-When you need to understand the directory layout, run `tree -I
-'__pycache__|*.egg-info|.venv|rawimage|checkpoints' -L 3` instead of maintaining
-a static listing here.
+When you need to understand the directory layout, run
+`tree -I '__pycache__|*.egg-info|.venv|rawimage|checkpoints' -L 3`
+instead of maintaining a static listing here.
 
 ## Key Design Decisions
 
@@ -74,8 +74,8 @@ a static listing here.
 
 ## Running Python
 
-- Always use `uv run python` to run scripts, tests, or ad-hoc snippets (use `uv
-  run --extra train python` when training dependencies are needed).
+- Always use `uv run python` to run scripts, tests, or ad-hoc snippets (use
+  `uv run --extra train python` when training dependencies are needed).
 
 ## Code Style
 
